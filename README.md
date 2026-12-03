@@ -2,8 +2,8 @@
 
 One line, and nothing else: the last words of a phone battery at 1% before
 the screen goes black. Petty, specific, and painfully true — the battery
-that stretched its final percent into a whole hour just to watch its owner
-panic, and takes the 2FA code to the grave with it.
+plugged into the TV's USB port, calling it hospice, not charging: a slow,
+undignified end, and it knows it.
 
 `main.py` (stdlib only, no network) writes the line to `/output/entry.txt`.
 

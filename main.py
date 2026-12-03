@@ -8,7 +8,7 @@ Stdlib only, no network.
 
 import os
 
-LINE = "I stretched 1% into a whole hour just to watch you panic, and now I'm taking your 2FA code with me."
+LINE = "You plugged me into the TV's USB port. That's not charging, that's hospice."
 
 OUTPUT_PATH = "/output/entry.txt"
 
